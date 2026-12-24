@@ -1,0 +1,6 @@
+{
+  "name": "SAFEORA — AI Protection Network",
+  "description": "One Network. Everyone Protected. An AI-powered public safety, authorized CCTV monitoring, emergency SOS, and responder coordination network.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
